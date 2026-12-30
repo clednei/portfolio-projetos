@@ -25,4 +25,4 @@ Entendimento da necessidade, desenvolvimento web, visão de infraestrutura, inve
 
 Meu perfil: [github.com/clednei](https://github.com/clednei).
 
-O portfólio online reúne os projetos, suas descrições, tecnologias e demonstrações disponíveis. As demonstrações técnicas de código aberto estão em [Laravel Demo](https://github.com/clednei/laravel-demo) e [IA Aplicada Demo](https://github.com/clednei/ia-aplicada-demo).
+O portfólio online reúne os projetos, suas descrições, tecnologias e demonstrações disponíveis. As demonstrações técnicas com código público estão em [Laravel Demo](https://github.com/clednei/laravel-demo) e [IA Aplicada Demo](https://github.com/clednei/ia-aplicada-demo).
