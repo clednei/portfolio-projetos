@@ -2,6 +2,8 @@
 
 Analista de Suporte de TI e Desenvolvedor Web, com foco em desenvolvimento assistido por IA, automação de processos e evolução contínua. MBA em Inteligência Artificial e Ciência de Dados na Saúde — PUCRS (cursando).
 
+🌐 **[Conheça o portfólio online](https://clednei.profitchannel.com.br)**
+
 ## Projetos
 
 | Projeto | Objetivo |
@@ -13,7 +15,7 @@ Analista de Suporte de TI e Desenvolvedor Web, com foco em desenvolvimento assis
 | **Projeto Fit** | Acompanhamento de alimentação, atividades e metas; em desenvolvimento. |
 | **Trinity** | Organização de projetos e acompanhamento de tarefas. |
 | **Biblioteca 3 Pilares** | Plataforma digital de livros, audiolivros, músicas e reflexões. |
-| **Portfólio** | Catálogo profissional de projetos com painel administrativo; em desenvolvimento. |
+| **[Portfólio](https://clednei.profitchannel.com.br)** | Catálogo profissional de projetos com painel administrativo; publicado. |
 
 ## Como trabalho
 
@@ -23,4 +25,4 @@ Entendimento da necessidade, desenvolvimento web, visão de infraestrutura, inve
 
 Meu perfil: [github.com/clednei](https://github.com/clednei).
 
-Documentação demonstrativa. Imagens, links e demonstrações públicas dos sistemas poderão ser acrescentados após revisão dos dados e publicação do portfólio.
+O portfólio online reúne os projetos, suas descrições, tecnologias e demonstrações disponíveis. As demonstrações técnicas de código aberto estão em [Laravel Demo](https://github.com/clednei/laravel-demo) e [IA Aplicada Demo](https://github.com/clednei/ia-aplicada-demo).
